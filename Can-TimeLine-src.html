@@ -510,7 +510,7 @@ text-decoration: underline;
     <div class="image-wrapper" id="wrappertop">	
          <!-- Top Dropdown Navigation Menu -->
   <div class="top-nav">
-    <label for="screen-jump">Slide ↕ or Jump to:</label>
+    <label for="screen-jump">Slide/Jump to:</label>
     <select id="screen-jump" onchange="jumpToScreen(this.value)">
       <option value="wrappertop">Start</option>
       <option value="wrapper1867">Canada Formed</option>
@@ -815,6 +815,12 @@ text-decoration: underline;
   
   
   <script>
+  
+  document.addEventListener('contextmenu', function(event) {
+event.preventDefault();
+alert('Right-click is disabled!');
+});
+  
    // Programmatic jumping without sliding
    const scroller = document.getElementById('main-scroller');
     const dotButtons = document.querySelectorAll('.dot-button');
